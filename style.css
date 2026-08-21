@@ -43,3 +43,11 @@ li{
 .expense{
     background:#f8d7da;
 }
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+li button{
+    padding:5px 10px;
+}
